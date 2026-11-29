@@ -1,34 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niloy Bormon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
-
 <body>
-    <header>
-        <h1>Niloy Bormon</h1>
-
-        <nav >
-            <a class="nav-a" href="">Profile</a>
-            <a class="nav-a" href="">Projects</a>
-            <a class="nav-a" href="">Certificates</a>
-            <a class="nav-a" href="">Education</a>
+    <header class="site-header">
+        <button class="resume-button" type="button" disabled title="Add your resume file to enable downloads">Download Resume</button>
+        <nav class="section-navigation" aria-label="Portfolio sections">
+            <div class="tabs" role="tablist" aria-label="Portfolio sections">
+                <button class="tab" id="home-tab" type="button" role="tab" aria-selected="true" aria-controls="home-panel" tabindex="0">Home</button>
+                <button class="tab" id="projects-tab" type="button" role="tab" aria-selected="false" aria-controls="projects-panel" tabindex="-1">Projects</button>
+                <button class="tab tab-more" id="about-tab" type="button" role="tab" aria-selected="false" aria-controls="about-panel" tabindex="-1">About Me</button>
+                <button class="tab tab-more" id="contact-tab" type="button" role="tab" aria-selected="false" aria-controls="contact-panel" tabindex="-1">Contact Me</button>
+            </div>
+            <select class="tab-dropdown" aria-label="More portfolio sections">
+                <option value="">More</option>
+                <option value="about-tab">About Me</option>
+                <option value="contact-tab">Contact Me</option>
+            </select>
         </nav>
     </header>
     <main>
-        <section>
-            <div class="profile">
-                <img src="/images/profile.jpg" alt="Niloy's picture">
+        <section id="home-panel" class="home-content" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+            <div class="intro">
+                <h1>Hi, I'm <span>Niloy Bormon</span></h1>
+                <p>I'm an undergraduate student at American International University-Bangladesh (AIUB).</p>
             </div>
-                            <h2>Hello, I am Niloy Bormon. I am currently doing my BSc in CSE from American International University-Bangladesh</h2>
-
+            <img class="profile-picture" src="images/profile.jpg" alt="Portrait of Niloy Bormon">
+            <section class="featured-projects" aria-labelledby="featured-projects-title">
+                <div class="featured-projects-heading">
+                    <h2 id="featured-projects-title">Projects</h2>
+                    <button class="featured-project-link" type="button" aria-label="Open Projects">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="featured-project-grid">
+                    <article class="featured-project-slot">
+                        <p class="featured-project-number">Featured Project 01</p>
+                        <h3>Project title</h3>
+                        <p class="featured-project-placeholder">Add a short project description here.</p>
+                    </article>
+                    <article class="featured-project-slot">
+                        <p class="featured-project-number">Featured Project 02</p>
+                        <h3>Project title</h3>
+                        <p class="featured-project-placeholder">Add a short project description here.</p>
+                    </article>
+                </div>
+            </section>
+        </section>
+        <section id="projects-panel" role="tabpanel" aria-labelledby="projects-tab" tabindex="0" hidden></section>
+        <section id="about-panel" class="about-content" role="tabpanel" aria-labelledby="about-tab" tabindex="0" hidden>
+            <article class="education-card">
+                <a class="education-image-link" href="https://www.aiub.edu/" target="_blank" rel="noopener noreferrer" aria-label="Visit the American International University-Bangladesh website">
+                    <img class="education-image" src="images/aiub_cover.webp" alt="American International University-Bangladesh campus">
+                </a>
+                <div class="education-details">
+                    <p class="education-label">University</p>
+                    <h2>American International University-Bangladesh (AIUB)</h2>
+                </div>
+            </article>
+            <article class="education-card">
+                <img class="education-image" src="images/unnamed.jpg" alt="Savar Laboratory College campus">
+                <div class="education-details">
+                    <p class="education-label">College</p>
+                    <h2>Savar Laboratory College</h2>
+                </div>
+            </article>
+        </section>
+        <section id="contact-panel" class="contact-content" role="tabpanel" aria-labelledby="contact-tab" tabindex="0" hidden>
+            <div class="contact-links">
+                <a class="social-link" href="https://www.linkedin.com/in/niloybormon/" target="_blank" rel="noopener noreferrer" aria-label="Visit Niloy Bormon on LinkedIn">
+                    <img class="social-icon linkedin-photo" src="images/linkedin.png" alt="">
+                    <span>LinkedIn</span>
+                </a>
+                <a class="social-link" href="https://github.com/NiloyBormon" target="_blank" rel="noopener noreferrer" aria-label="Visit Niloy Bormon on GitHub">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.11.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.405 1.02.005 2.047.14 3.006.405 2.29-1.552 3.295-1.23 3.295-1.23.655 1.653.244 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"></path>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+            <div class="email-link">
+                <span class="email-label">Email</span>
+                <div class="email-actions">
+                    <a href="mailto:niloybormon@proton.me">niloybormon@proton.me</a>
+                    <a class="provider-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=niloybormon%40proton.me" target="_blank" rel="noopener noreferrer">Gmail</a>
+                    <a class="provider-link" href="https://outlook.office.com/mail/deeplink/compose?to=niloybormon%40proton.me" target="_blank" rel="noopener noreferrer">Outlook</a>
+                    <a class="provider-link" href="https://mail.proton.me/u/0/inbox" target="_blank" rel="noopener noreferrer">Proton Mail</a>
+                </div>
+            </div>
         </section>
     </main>
-    <footer></footer>
+    <script src="scripts/script.js"></script>
 </body>
-
 </html>
