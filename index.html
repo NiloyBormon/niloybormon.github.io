@@ -42,35 +42,104 @@
                 <div class="featured-project-grid">
                     <article class="featured-project-slot">
                         <p class="featured-project-number">Featured Project 01</p>
-                        <h3>Project title</h3>
-                        <p class="featured-project-placeholder">Add a short project description here.</p>
+                        <h3>Shop Management System</h3>
+                        <p class="featured-project-placeholder">A PHP and MySQL app for shop owners to manage accounts, staff, and products.</p>
+                        <a class="project-repo-link" href="https://github.com/NiloyBormon/Shop-Management-System" target="_blank" rel="noopener noreferrer">View on GitHub
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17 17 7M8 7h9v9"></path>
+                            </svg>
+                        </a>
                     </article>
                     <article class="featured-project-slot">
                         <p class="featured-project-number">Featured Project 02</p>
-                        <h3>Project title</h3>
-                        <p class="featured-project-placeholder">Add a short project description here.</p>
+                        <h3>Windows 11 Clock Clone</h3>
+                        <p class="featured-project-placeholder">A C# desktop app recreating the Windows 11 clock.</p>
+                        <a class="project-repo-link" href="https://github.com/NiloyBormon/WindowsClockClone" target="_blank" rel="noopener noreferrer">View on GitHub
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17 17 7M8 7h9v9"></path>
+                            </svg>
+                        </a>
                     </article>
                 </div>
             </section>
+            <section class="skills-section" aria-labelledby="skills-title">
+                <div class="skills-heading">
+                    <div>
+                        <p class="skills-eyebrow">My toolkit</p>
+                        <h2 id="skills-title">Tools &amp; Languages</h2>
+                    </div>
+                    <p class="skills-learning">Currently learning <strong>Node.js</strong></p>
+                </div>
+                <ul class="skills-list">
+                    <li class="skill-chip">C++</li>
+                    <li class="skill-chip">Python</li>
+                    <li class="skill-chip">JavaScript</li>
+                    <li class="skill-chip">HTML</li>
+                    <li class="skill-chip">CSS</li>
+                </ul>
+            </section>
         </section>
-        <section id="projects-panel" role="tabpanel" aria-labelledby="projects-tab" tabindex="0" hidden></section>
+        <section id="projects-panel" class="projects-content" role="tabpanel" aria-labelledby="projects-tab" tabindex="0" hidden>
+            <h1 class="projects-page-title">Projects</h1>
+            <div class="project-grid">
+                <article class="project-card">
+                    <p class="project-card-type">PHP · MySQL</p>
+                    <h2>Shop Management System</h2>
+                    <p>A shop management app with owner accounts, dashboards, staff, and product management.</p>
+                    <a class="project-repo-link" href="https://github.com/NiloyBormon/Shop-Management-System" target="_blank" rel="noopener noreferrer">View on GitHub
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M7 17 17 7M8 7h9v9"></path>
+                        </svg>
+                    </a>
+                </article>
+                <article class="project-card">
+                    <p class="project-card-type">C# Desktop App</p>
+                    <h2>Windows 11 Clock Clone</h2>
+                    <p>A C# desktop app recreating the Windows 11 clock.</p>
+                    <a class="project-repo-link" href="https://github.com/NiloyBormon/WindowsClockClone" target="_blank" rel="noopener noreferrer">View on GitHub
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M7 17 17 7M8 7h9v9"></path>
+                        </svg>
+                    </a>
+                </article>
+            </div>
+        </section>
         <section id="about-panel" class="about-content" role="tabpanel" aria-labelledby="about-tab" tabindex="0" hidden>
-            <article class="education-card">
-                <a class="education-image-link" href="https://www.aiub.edu/" target="_blank" rel="noopener noreferrer" aria-label="Visit the American International University-Bangladesh website">
-                    <img class="education-image" src="images/aiub_cover.webp" alt="American International University-Bangladesh campus">
-                </a>
-                <div class="education-details">
-                    <p class="education-label">University</p>
-                    <h2>American International University-Bangladesh (AIUB)</h2>
+            <header class="about-intro">
+                <p class="about-eyebrow">About me</p>
+                <h1>My academic journey<span>.</span></h1>
+                <p>I'm Niloy Bormon, an undergraduate student at American International University-Bangladesh (AIUB).</p>
+            </header>
+            <section class="education-section" aria-labelledby="education-title">
+                <div class="education-heading">
+                    <h2 id="education-title">Education</h2>
+                    <p>A little about where I study</p>
                 </div>
-            </article>
-            <article class="education-card">
-                <img class="education-image" src="images/unnamed.jpg" alt="Savar Laboratory College campus">
-                <div class="education-details">
-                    <p class="education-label">College</p>
-                    <h2>Savar Laboratory College</h2>
+                <div class="education-grid">
+                    <article class="education-card">
+                        <a class="education-image-link" href="https://www.aiub.edu/" target="_blank" rel="noopener noreferrer" aria-label="Visit the American International University-Bangladesh website">
+                            <img class="education-image" src="images/aiub_cover.webp" alt="American International University-Bangladesh campus">
+                        </a>
+                        <div class="education-details">
+                            <p class="education-label">University</p>
+                            <h3>American International University-Bangladesh</h3>
+                            <p class="education-meta">Undergraduate student</p>
+                            <a class="education-link" href="https://www.aiub.edu/" target="_blank" rel="noopener noreferrer">Visit AIUB
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="education-card">
+                        <img class="education-image" src="images/unnamed.jpg" alt="Savar Laboratory College campus">
+                        <div class="education-details">
+                            <p class="education-label">College</p>
+                            <h3>Savar Laboratory College</h3>
+                        </div>
+                    </article>
                 </div>
-            </article>
+            </section>
         </section>
         <section id="contact-panel" class="contact-content" role="tabpanel" aria-labelledby="contact-tab" tabindex="0" hidden>
             <div class="contact-links">
